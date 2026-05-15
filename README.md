@@ -1,7 +1,7 @@
 1> React Todo App
 
  >>>>>>Live Demo>>>>>
-https://basic-react-todo-pzywoo4fu-akash-s-r.vercel.app
+https://basic-react-todo-pink.vercel.app/
 
 A basic Todo Application built using React.js for practicing React Hooks, state management, event handling, and dynamic UI rendering.
 
